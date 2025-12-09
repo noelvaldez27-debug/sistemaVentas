@@ -1,0 +1,23 @@
+.layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-primary);
+}
+
+.layout-main {
+    flex: 1;
+    padding: var(--spacing-xl);
+}
+
+.layout-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    animation: fadeIn 0.3s ease-out;
+}
+
+@media (max-width: 768px) {
+    .layout-main {
+        padding: var(--spacing-md);
+    }
+}
